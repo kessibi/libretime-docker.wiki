@@ -35,6 +35,7 @@ USERDIR=/srv
 TZ=FR
 ```
 
-With these, run `docker-compose up`. The first `up` will trigger installation.
+With these, run `docker-compose up`. The first `up` will trigger installation. It will need you to complete the installation of libretime on your web browser and run `docker exec libretime sh /libre_start.sh` when asked to
+run `sudo service` commands.
 
 You can safely `docker-compose down` and `docker-compose up` again.
