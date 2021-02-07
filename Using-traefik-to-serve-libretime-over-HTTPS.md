@@ -16,12 +16,7 @@ services:
       - PUID=1000
       - PGID=1000
       - TZ=${TZ}
-    volumes:
-      - ${USERDIR}/docker/libretime/airtime:/etc/airtime
-      - ${USERDIR}/docker/libretime/stor:/srv/airtime/stor
-      - ${USERDIR}/docker/libretime/watch:/srv/airtime/watch
-      - libretime_postgres:/var/lib/postgresql/10/main
-      - ${USERDIR}/docker/libretime/liquidsoap:/usr/local/lib/python2.7/dist-packages/airtime_playout-1.0-py2.7.egg/liquidsoap/
+    volumes: ...
     restart: always
     labels:
       - "traefik.enable=true"
