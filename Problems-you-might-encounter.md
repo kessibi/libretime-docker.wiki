@@ -18,6 +18,6 @@ Libretime expects you to visit its web content on port 80 by default and can pre
 
 ### Updating liquidsoap conf files
 
-With this docker image, you have the ability to change the files in `usr/local/lib/python2.7/dist-packages/airtime_playout-1.0-py2.7.egg/liquidsoap`, and mostly one called `ls_script.liq` which you can edit to change rotations, ads, fail-over behaviors. You don't have to edit it from inside the container as it is exposed (ex: can access from `${USERDIR}/docker/libretime/liquidsoap` in the sample `docker-compose.yml`).
+With this docker image, you have the ability to change the files in `usr/local/lib/python3.7/dist-packages/airtime_playout-1.0-py3.7.egg/liquidsoap`, and mostly one called `ls_script.liq` which you can edit to change rotations, ads, fail-over behaviors. You don't have to edit it from inside the container as it is exposed (ex: can access from `${USERDIR}/docker/libretime/liquidsoap` in the sample `docker-compose.yml`).
 
 The important information is that you need to restart airtime-liquidsoap when doing so. The easiest way of doing that is by running `docker exec libretime sh /libre_start.sh`.
