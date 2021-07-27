@@ -7,7 +7,7 @@ version: "3.6"
 
 services:
   libretime:
-    image: odclive/libretime-docker:v0.1
+    image: odclive/libretime-docker:latest
     container_name: libretime
     environment:
       - PUID=1000
